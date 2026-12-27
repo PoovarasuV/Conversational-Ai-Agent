@@ -14,6 +14,7 @@ The prototype demonstrates the five assignment areas:
 
 ### Application screenshots
 
+#YUNO dashboard
 ![YUNO dashboard](screenshots/01-dashboard.png)
 
 ![Streaming chat](screenshots/02-streaming-chat.png)
