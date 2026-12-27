@@ -14,10 +14,15 @@ The prototype demonstrates the five assignment areas:
 
 ### Application screenshots
 
-#YUNO dashboard
+## YUNO dashboard
+
 ![YUNO dashboard](screenshots/01-dashboard.png)
 
+## Streaming chat
+
 ![Streaming chat](screenshots/02-streaming-chat.png)
+
+## Interruption handling
 
 ![Interruption handling](screenshots/03-interruption-handling.png)
 
