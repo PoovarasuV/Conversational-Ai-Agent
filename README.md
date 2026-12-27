@@ -10,26 +10,7 @@ The prototype demonstrates the five assignment areas:
 4. Local vs. cloud AI architecture
 5. System reliability and evaluation
 
-> **Project status:** Working prototype. This README distinguishes observed behaviour from features that still require further validation.
-
 ---
-
-## Screenshots
-
-Create a `screenshots/` folder in the project root. Save your screenshots using these exact filenames. Once the images are in that folder and committed to GitHub, they will appear below.
-
-| Filename | Screenshot to capture |
-|---|---|
-| `01-dashboard.png` | Full YUNO dashboard showing chat and the System Pulse sidebar |
-| `02-streaming-chat.png` | A normal question while the assistant is streaming its response
-| `03-interruption-handling.png` | Send a newer instruction while an older response is generating; show the newest response |
-| `04-action-center.png` | Action Center showing a reminder and its scheduled status |
-| `05-action-revision-history.png` | Reminder history showing an older revision cancelled and the latest revision scheduled |
-| `06-memory-vault.png` | Memory interface showing a saved user fact or preference |
-| `07-memory-correction.png` | The Java-to-Python memory correction scenario and YUNO's latest answer |
-| `08-ai-routing.png` | AI Routing or System Pulse showing local Qwen and cloud Gemini availability |
-| `09-offline-fallback.png` | Successful local-model response after cloud connectivity is unavailable |
-| `10-test-results.png` | Terminal showing the result of `pytest -q` |
 
 ### Application screenshots
 
