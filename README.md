@@ -171,22 +171,6 @@ pytest -q
 
 ---
 
-## Demo walkthrough
-
-Use this sequence when recording the demo video:
-
-1. Send a normal question and show streaming output.
-2. Send a long question, then quickly send a new instruction. Show that the earlier generation is cancelled and the newest instruction is handled.
-3. Send `Remind me to call Rahul at 6 PM.` Then send `Actually, make that 7 PM.` Open Action Center and show the previous revision cancelled and the updated revision scheduled.
-4. Send `Remember that my preferred backend programming language is Java.` Then correct it with `I now prefer Python for backend development. Remember this as my latest preference.` Ask YUNO for the current preference and show that it answers Python.
-5. Ask YUNO to distinguish the older Java preference from the latest Python preference.
-6. Send a temporary instruction such as `For this answer only, use bullet points.` Check that it is not added to persistent memory.
-7. Open AI Routing or System Pulse to show provider status. Test local inference with Ollama and cloud inference after adding a Gemini key.
-8. Demonstrate offline fallback by disconnecting network connectivity during a cloud request, while keeping the backend and Ollama running. Show that a local response is produced when the cloud request fails before any response text is streamed.
-9. Show automated test results from `pytest -q`.
-
----
-
 ## Reminder behaviour and boundaries
 
 Reminders are stored in SQLite and the scheduler transitions due, current revisions to `triggered`. They appear in the Action Center. This prototype does **not** send SMS, email, calendar invites or OS push notifications. It does not claim that an external notification was delivered. The local reminder state machine is implemented end to end and can be extended with a notification adapter later.
