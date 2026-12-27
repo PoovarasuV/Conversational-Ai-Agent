@@ -197,23 +197,6 @@ Reminders are stored in SQLite and the scheduler transitions due, current revisi
 
 ---
 
-## Reliability testing notes
-
-The following table summarizes manual observations made during development. See `docs/TESTING_REPORT.md` for the full test cases, evidence and follow-up work.
-
-| Assignment scenario | Observed behaviour | Current assessment |
-|---|---|---|
-| User interrupts an ongoing response | The frontend ignored stale request output in exercised interruption scenarios. | Manual UI behaviour observed; backend cancellation and persistence should be validated separately. |
-| User changes an instruction during execution | Newer instruction handling and generation version checks were exercised. | Continue testing rapid and concurrent requests. |
-| Multiple requests arrive simultaneously | Rapid sequential requests were exercised; a full multi-connection concurrency test remains important. | Further validation required. |
-| Network connectivity is lost during a request | Gemini logged `ReadTimeout`, then `ConnectError` on retry; YUNO returned a local-model response. | Manual offline fallback observed. |
-| Same action is submitted more than once | Repeating an identical reminder produced Revision 1 as `cancelled` and Revision 2 as `scheduled`. | One active reminder observed; strict no-op idempotency is not yet demonstrated. |
-| Memory retrieves outdated or conflicting information | YUNO recalled Java as the older preference and Python as the latest corrected preference. | Response-level conflict handling observed; database-level persistence should also be inspected. |
-
-Do not treat an observed UI response as proof of database-level persistence or complete cancellation of underlying work. Distinguish manual observations, automated tests and unverified behaviour in the testing report.
-
----
-
 ## Architecture and technical documentation
 
 - `docs/ARCHITECTURE.md` — component and sequence diagrams.
