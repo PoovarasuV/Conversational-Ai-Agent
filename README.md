@@ -245,13 +245,4 @@ yuno-ai/
 
 ---
 
-## Security
-
-- Do not commit `.env`, `.env.local`, API keys, tokens or credentials.
-- Keep `backend/.env` and `frontend/.env.local` local.
-- Review screenshots before committing them to ensure they do not expose API keys, personal data, terminal secrets or private information.
-- Use a dedicated demo database or remove personal test data before publishing the repository.
-
----
-
 **Built as a technical assignment prototype for YUNO — Langent Pvt. Ltd.**
