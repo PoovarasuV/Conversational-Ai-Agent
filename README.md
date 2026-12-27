@@ -12,7 +12,7 @@ The prototype demonstrates the five assignment areas:
 
 ---
 
-### Application screenshots
+## Application screenshots
 
 ## YUNO dashboard
 
@@ -26,17 +26,31 @@ The prototype demonstrates the five assignment areas:
 
 ![Interruption handling](screenshots/03-interruption-handling.png)
 
+## Action Center
+
 ![Action Center](screenshots/04-action-center.png)
+
+## Action revision history
 
 ![Action revision history](screenshots/05-action-revision-history.png)
 
+## Memory Vault
+
 ![Memory Vault](screenshots/06-memory-vault.png)
+
+## Memory Correction
 
 ![Memory correction](screenshots/07-memory-correction.png)
 
+## AI routing
+
 ![AI routing](screenshots/08-ai-routing.png)
 
+## Offline fallback
+
 ![Offline fallback](screenshots/09-offline-fallback.png)
+
+## Automated test results
 
 ![Automated test results](screenshots/10-test-results.png)
 
